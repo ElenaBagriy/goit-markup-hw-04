@@ -44,6 +44,9 @@
   padding: 24px 0;
   font-weight: 500;
   color: var(--contrast-high-color);
+  transition-property: color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .header-contacts {
@@ -54,6 +57,9 @@
   color: var(--text-primary-color);
   display: block;
   padding: 24px 0;
+  transition-property: color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .nav-link:hover,
@@ -61,4 +67,21 @@
 .contacts-link:hover,
 .contacts-link:focus {
   color: var(--brand-pressed-color);
+}
+
+.nav-link.active {
+  position: relative;
+  color: var(--brand-pressed-color);
+}
+
+.nav-link.active::after {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  content: "";
+  border-radius: 2px;
+  width: 100%;
+  height: 4px;
+  background-color: var(--brand-pressed-color);
+  margin-top: 19px;
 }

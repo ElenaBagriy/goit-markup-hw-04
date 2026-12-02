@@ -30,7 +30,6 @@
   display: flex;
   gap: 40px;
   align-items: center;
-  margin-right: 340px;
 }
 
 .contacts-list {
@@ -51,6 +50,7 @@
 
 .header-contacts {
   font-style: normal;
+  margin-left: auto;
 }
 
 .contacts-link {
